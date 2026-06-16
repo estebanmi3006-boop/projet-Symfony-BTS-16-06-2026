@@ -1,0 +1,55 @@
+{
+  "name": "esteb/movie-library",
+  "description": "Gestion d'une vidéothèque avec Symfony 7",
+  "type": "project",
+  "keywords": ["symfony", "movie", "crud", "bts"],
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Esteb",
+      "email": "esteb@example.com"
+    }
+  ],
+  "require": {
+    "php": "^8.1",
+    "symfony/console": "^7.0",
+    "symfony/framework-bundle": "^7.0",
+    "symfony/doctrine-bridge": "^7.0",
+    "symfony/orm-pack": "^2.3",
+    "symfony/form": "^7.0",
+    "symfony/validator": "^7.0",
+    "symfony/twig-bundle": "^7.0",
+    "symfony/flex": "^2.0",
+    "doctrine/orm": "^2.14",
+    "doctrine/dbal": "^3.6",
+    "doctrine/migrations": "^3.5",
+    "symfony/runtime": "^7.0"
+  },
+  "require-dev": {
+    "symfony/var-dumper": "^7.0",
+    "symfony/maker-bundle": "^1.48"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  },
+  "scripts": {
+    "post-install-cmd": [
+      "@auto-scripts"
+    ],
+    "post-update-cmd": [
+      "@auto-scripts"
+    ],
+    "auto-scripts": {
+      "cache:clear": "symfony-cmd",
+      "assets:install %PUBLIC_DIR%": "symfony-cmd"
+    }
+  },
+  "extra": {
+    "symfony": {
+      "allow-contrib": true,
+      "require": "7.0.*"
+    }
+  }
+}
